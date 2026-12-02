@@ -386,6 +386,7 @@ function settings(){
  const mi=(c,ic)=>`<i style="background:${c[0]};color:${c[1]}">${ic}</i>`;
  $('#view').innerHTML=`<div style="max-width:640px;margin:auto"><div class="hi"><div><small>RecetasLau</small><h1 class="ttl">El recetario de Lau</h1></div><div class="av">L</div></div>
  <div class="stat" style="margin-top:20px"><div><b>${S.recipes.length}</b><span>recetas</span></div><div><b>${fav}</b><span>favoritas</span></div><div><b>${ph}</b><span>con foto</span></div></div>
+ ${window.Capacitor?'':`<div class="menu"><a href="descargar.html">${mi(PAL.Almuerzo,I.down)}<span>Descargar la app<small>Para Android, o instálala en iPhone</small></span></a></div>`}
  <div class="menu"><button data-act="export">${mi(PAL.Bebidas,I.up)}<span>Exportar recetas<small>Guarda una copia o pásalas a otro celular</small></span></button>
  <button data-act="import">${mi(PAL.Cena,I.down)}<span>Importar copia<small>Recupera recetas desde un archivo</small></span></button></div>
  <div class="menu"><button data-act="samples">${mi(PAL.Desayuno,I.book)}<span>Recuperar recetas de Lau<small>Vuelve a agregar las fichas técnicas que hayas borrado</small></span></button>

@@ -22,6 +22,9 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      - name: Usar siempre la misma llave para el APK (permite actualizar sin desinstalar)
+        run: mkdir -p ~/.android && cp ci/debug.keystore ~/.android/debug.keystore
+
       - name: Instalar Capacitor y crear proyecto Android
         run: |
           npm install
@@ -53,7 +56,7 @@ jobs:
       - name: Renombrar archivos
         run: |
           mkdir salida
-          cp android/app/build/outputs/apk/debug/app-debug.apk salida/RecetasLau-prueba.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk salida/RecetasLau.apk
           cp android/app/build/outputs/bundle/release/app-release.aab salida/RecetasLau-playstore.aab
 
       - name: Publicar en Releases
@@ -62,7 +65,7 @@ jobs:
           tag_name: v1.0.${{ github.run_number }}
           name: RecetasLau 1.0.${{ github.run_number }}
           body: |
-            - **RecetasLau-prueba.apk**: para instalar directo en un celular Android.
+            - **RecetasLau.apk**: descárgalo en el celular Android y ábrelo para instalar la app.
             - **RecetasLau-playstore.aab**: el archivo que se sube a Google Play Console.
           files: salida/*
 
