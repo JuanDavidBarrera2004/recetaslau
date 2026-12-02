@@ -37,7 +37,7 @@ Comida y bebida
 Apta para todo público (sin violencia, sin contenido para adultos, sin compras, sin anuncios).
 
 ## Política de privacidad (URL)
-Cuando la página esté publicada: https://TU-USUARIO.github.io/recetaslau/privacidad.html
+https://juandavidbarrera2004.github.io/recetaslau/privacidad.html
 
 ## Seguridad de los datos (Google Play)
 - ¿La app recopila o comparte datos de usuario? **No**

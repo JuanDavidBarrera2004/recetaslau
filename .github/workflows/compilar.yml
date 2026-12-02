@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
   android:
@@ -70,13 +68,11 @@ jobs:
 
   web:
     runs-on: ubuntu-latest
-    continue-on-error: true
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Publicar la página web
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: www
-      - uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./www
+          enable_jekyll: false
