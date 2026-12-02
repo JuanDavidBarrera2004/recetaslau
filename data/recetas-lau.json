@@ -1,0 +1,691 @@
+{
+ "app": "recetaslau",
+ "v": 1,
+ "recipes": [
+  {
+   "id": "lau-waldorf",
+   "title": "Ensalada Waldorf",
+   "cat": "Ensaladas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "500 g de apio",
+    "500 g de ciruelas secas",
+    "4 manzanas",
+    "500 g de nueces",
+    "1000 g de mayonesa",
+    "200 g de crema de leche",
+    "1/2 limón",
+    "1 pizca de sal",
+    "5 g de azúcar"
+   ],
+   "steps": [
+    "Pica la manzana en cubos y añádele agua con limón. Quítale las venas al apio y trocea las nueces en trozos pequeños.",
+    "Corta el apio en medias lunas. Añade la crema de leche, la mayonesa, una pizca de sal y una cucharada de azúcar, con las nueces y las ciruelas.",
+    "Por último agrega la manzana y mezcla con la mayonesa y la crema.",
+    "Emplata en un plato redondo plano."
+   ],
+   "notes": "Herramientas: cuchillo, tabla, 5 recipientes hondos. Montaje: plato plano, cucharón.",
+   "fav": false,
+   "created": 1764700000000
+  },
+  {
+   "id": "lau-pericos",
+   "title": "Huevos pericos",
+   "cat": "Desayuno",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "Sal al gusto",
+    "200 g de cebolla larga",
+    "100 g de tomate",
+    "15 huevos",
+    "250 ml de aceite",
+    "300 ml de agua"
+   ],
+   "steps": [
+    "Pica el tomate en cubos pequeños y pica la cebolla.",
+    "En una sartén sofríe la cebolla con el tomate y la sal para hacer un guiso. Añade el agua y deja que reduzca.",
+    "Después agrega los huevos y mezcla hasta que sequen.",
+    "Monta en un plato plano."
+   ],
+   "notes": "Herramientas: sartén, cuchara, tabla, cuchillo, 3 recipientes. Montaje: cuchara, plato.",
+   "fav": false,
+   "created": 1764699940000
+  },
+  {
+   "id": "lau-caprese",
+   "title": "Ensalada caprese",
+   "cat": "Ensaladas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "600 g de queso búfala",
+    "100 g de albahaca",
+    "400 g de tomate",
+    "Vinagre balsámico",
+    "1 g de sal",
+    "100 ml de aceite de oliva"
+   ],
+   "steps": [
+    "Lava muy bien los tomates con la albahaca.",
+    "Corta en rodajas el tomate y el queso.",
+    "Emplata en un plato plano intercalando tomate y queso.",
+    "Al final ponle albahaca, sal, aceite de oliva y la reducción de vinagre balsámico."
+   ],
+   "notes": "Herramientas: cuchillo, tabla, bowls. Montaje: plato, cuchara, pinza.",
+   "fav": false,
+   "created": 1764699880000
+  },
+  {
+   "id": "lau-cesar",
+   "title": "Ensalada César",
+   "cat": "Ensaladas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "0,6 lechuga batavia",
+    "0,6 lechuga crespa",
+    "25 g de queso parmesano",
+    "0,2 pan",
+    "0,5 lata de atún",
+    "1000 g de mayonesa"
+   ],
+   "steps": [
+    "Corta el pan en crutones (cubos), lava la lechuga y escurre el atún.",
+    "Mete el pan al horno por dos minutos. Corta la lechuga y mezcla la mayonesa con el parmesano.",
+    "Agrega la lechuga en un bowl con el atún, la mezcla de mayonesa, los crutones y queso parmesano.",
+    "Emplata en un plato blanco plano."
+   ],
+   "notes": "Herramientas: cuchillo, tabla, bowl, horno. Montaje: plato, pinzas.",
+   "fav": false,
+   "created": 1764699820000
+  },
+  {
+   "id": "lau-huevos-tibios-duros",
+   "title": "Huevos tibios y duros",
+   "cat": "Desayuno",
+   "time": 12,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "4 huevos",
+    "10 g de vinagre blanco"
+   ],
+   "steps": [
+    "Pon a hervir los huevos con un chorrito de vinagre.",
+    "A los 6 minutos retira 2 huevos: esos quedan tibios.",
+    "Deja los otros unos minutos más y quedan duros."
+   ],
+   "notes": "Herramientas: olla. Montaje: plato.",
+   "fav": false,
+   "created": 1764699760000
+  },
+  {
+   "id": "lau-huevo-poche",
+   "title": "Huevo poché",
+   "cat": "Desayuno",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "4 huevos",
+    "Salsa holandesa",
+    "4 panes",
+    "1 litro de agua",
+    "Un chorrito de vinagre blanco"
+   ],
+   "steps": [
+    "Pon agua y vinagre en una olla al fuego. Rompe el huevo en un bowl, pásalo a la olla, déjalo de 3 a 4 minutos y retíralo.",
+    "Corta el pan en círculos y hornéalo. Cuando esté, sácalo.",
+    "Pon el huevo encima del pan y al final agrega salsa holandesa."
+   ],
+   "notes": "Herramientas: olla, horno, cuchara, bowl. Montaje: plato, cuchara.",
+   "fav": false,
+   "created": 1764699700000
+  },
+  {
+   "id": "lau-holandesa",
+   "title": "Salsa holandesa",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Difícil",
+   "photo": "",
+   "ing": [
+    "Huevos (yemas)",
+    "Mantequilla",
+    "Vino blanco",
+    "Cebolla",
+    "Pimienta",
+    "Sal"
+   ],
+   "steps": [
+    "Separa las yemas de las claras y agrega pimienta y sal a las yemas.",
+    "Reduce el vino con la cebolla, añádelo a las yemas y mezcla.",
+    "Clarifica la mantequilla.",
+    "En una olla con agua hirviendo (baño María) pon encima la mezcla y agrega la mantequilla en hilo mientras mezclas, hasta tener una textura cremosa."
+   ],
+   "notes": "En la ficha original esta receta aparece con el nombre de \"mayonesa\". Herramientas: olla, bowl, batidor globo. Montaje: cuchara, platos.",
+   "fav": false,
+   "created": 1764699640000
+  },
+  {
+   "id": "lau-coleslaw",
+   "title": "Coleslaw",
+   "cat": "Ensaladas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "300 g de zanahoria",
+    "5 g de azúcar",
+    "0,4 repollo",
+    "0,8 piña",
+    "200 ml de crema de leche",
+    "Mayonesa",
+    "1 g de sal"
+   ],
+   "steps": [
+    "En una olla hierve agua, pon el repollo 1 minuto, sácalo y ponlo en agua fría.",
+    "Corta la piña en cubos pequeños y ponla en una sartén con azúcar hasta que reduzca.",
+    "Ralla la zanahoria.",
+    "Mezcla la mayonesa con la crema de leche, azúcar y sal, y en un bowl grande mezcla todo."
+   ],
+   "notes": "Herramientas: olla, sartén, tabla, cuchillo, rallador. Montaje: plato, cuchara.",
+   "fav": false,
+   "created": 1764699580000
+  },
+  {
+   "id": "lau-mayonesa",
+   "title": "Mayonesa",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "Huevos (yemas)",
+    "Aceite",
+    "Sal",
+    "Limón",
+    "Mostaza",
+    "Pimienta"
+   ],
+   "steps": [
+    "Separa las claras de las yemas.",
+    "A las yemas ponles sal, pimienta, limón y mostaza, y mezcla.",
+    "Ve agregando el aceite en forma de hilo y mezcla hasta tener una mayonesa cremosa."
+   ],
+   "notes": "",
+   "fav": false,
+   "created": 1764699520000
+  },
+  {
+   "id": "lau-tortilla",
+   "title": "Tortilla española",
+   "cat": "Almuerzo",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "250 g de cebolla cabezona",
+    "500 g de papa sabanera",
+    "1 g de sal",
+    "1 g de pimienta",
+    "15 huevos",
+    "10 g de ajo",
+    "50 ml de aceite de oliva",
+    "50 ml de salsa pomodoro"
+   ],
+   "steps": [
+    "Lava las papas y córtalas a la mitad a lo largo, y luego en medias lunas no tan delgadas. Corta la cebolla en julianas. Bate los huevos en un bowl y reserva.",
+    "En una olla pon agua, la papa y la cebolla picadas, y agrega sal y ajo. Deja hervir hasta que la papa ablande.",
+    "Cuela el agua y mezcla con los huevos batidos.",
+    "En una sartén con buen aceite pon la mezcla y deja que se cocine de lado y lado. Retírala.",
+    "Córtala como si fuera una torta y sirve cada porción con salsa pomodoro."
+   ],
+   "notes": "Herramientas: olla, cuchillo, tabla, bowl, sartén, bandeja, tenedor, colador. Montaje: plato, cuchara, pinza.",
+   "fav": false,
+   "created": 1764699460000
+  },
+  {
+   "id": "lau-fondo-oscuro",
+   "title": "Fondo oscuro",
+   "cat": "Fondos",
+   "time": 150,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "500 g de zanahoria",
+    "500 g de cebolla cabezona",
+    "50 g de ajo",
+    "250 g de costilla de res",
+    "1 g de sal"
+   ],
+   "steps": [
+    "Corta la zanahoria en cubos y pica la cebolla. Ponlas en una bandeja con sal, la costilla y mucho ajo, y mételas al horno a 180 °C hasta que queden oscuras, tipo quemado.",
+    "En una olla añade agua y lo que tostaste, con sal, y deja cocinar por 2 horas.",
+    "Pasadas las dos horas, deja enfriar."
+   ],
+   "notes": "",
+   "fav": false,
+   "created": 1764699400000
+  },
+  {
+   "id": "lau-papa-william",
+   "title": "Papa William",
+   "cat": "Acompañamientos",
+   "time": 0,
+   "serv": 1,
+   "dif": "Difícil",
+   "photo": "",
+   "ing": [
+    "1000 g de papa",
+    "1 g de sal",
+    "150 g de queso",
+    "1000 g de tocineta",
+    "250 g de miga de pan",
+    "15 huevos",
+    "250 g de harina",
+    "1000 ml de aceite"
+   ],
+   "steps": [
+    "Pela la papa y ponla a cocinar. Cuando esté blanda, retira el agua. Corta el queso en cubos. En una sartén asa la tocineta sin que quede tostada.",
+    "En 3 bowls pon harina, huevo y miga de pan.",
+    "Con la papa hecha puré coge una porción, hazle un hueco, ponle la tocineta con el queso y ciérrala formando una pera.",
+    "Pásala por harina, luego huevo y miga de pan, y fríela en aceite a 180 °C. Cuando esté dorada, retírala.",
+    "En un plato plano pon las peras y decóralas con ramitas de perejil."
+   ],
+   "notes": "Herramientas: olla, colador, batidor globo, bowl, cuchillo, tabla. Montaje: pinza, plato.",
+   "fav": false,
+   "created": 1764699340000
+  },
+  {
+   "id": "lau-fondo-rubio",
+   "title": "Fondo rubio",
+   "cat": "Fondos",
+   "time": 50,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "500 g de cebolla cabezona",
+    "250 g de zanahoria",
+    "10 g de laurel",
+    "20 g de tomillo",
+    "70 g de hueso de pollo",
+    "1 g de sal"
+   ],
+   "steps": [
+    "Pica la zanahoria y la cebolla, y haz un bouquet con el laurel y el tomillo.",
+    "En una olla sofríe las verduras con el hueso. Cuando esté sofrito, agrega agua que cubra muy bien, con sal, y deja cocinar por 40 minutos.",
+    "Cuando esté listo, baja del fuego y deja que enfríe."
+   ],
+   "notes": "Herramientas: olla, cuchillo, tabla. Montaje: —.",
+   "fav": false,
+   "created": 1764699280000
+  },
+  {
+   "id": "lau-fondo-claro",
+   "title": "Fondo claro de pescado",
+   "cat": "Fondos",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "250 g de cabeza de pescado",
+    "500 g de cebolla",
+    "250 g de zanahoria",
+    "50 g de ajo",
+    "1 g de sal"
+   ],
+   "steps": [
+    "Pica la zanahoria y la cebolla. Pon a cocinar las verduras en una olla y en otra la cabeza de pescado.",
+    "Cuando las verduras ablanden, mezcla los dos caldos."
+   ],
+   "notes": "",
+   "fav": false,
+   "created": 1764699220000
+  },
+  {
+   "id": "lau-papa-duquesa",
+   "title": "Papa duquesa",
+   "cat": "Acompañamientos",
+   "time": 50,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "150 g de papas",
+    "250 g de mantequilla",
+    "5 huevos",
+    "100 g de queso parmesano",
+    "1 g de sal"
+   ],
+   "steps": [
+    "Pela las papas y cocínalas con sal. Cuando estén, hazlas puré y añade queso parmesano con huevo y mantequilla.",
+    "En una manga pastelera añade el relleno, forma suspiros y hornéalos por 20 minutos.",
+    "Sirve en un plato plano."
+   ],
+   "notes": "Herramientas: olla, bandeja, cuchillo, tabla, bowl, manga pastelera. Montaje: pinzas, plato.",
+   "fav": false,
+   "created": 1764699160000
+  },
+  {
+   "id": "lau-cortes-verduras",
+   "title": "Cortes de verduras",
+   "cat": "Técnicas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "500 g de cebolla cabezona",
+    "0,2 repollo",
+    "500 g de apio",
+    "600 g de pimentón",
+    "0,6 brócoli",
+    "500 g de zanahoria",
+    "1 ajo",
+    "100 g de habichuela",
+    "Cebolla larga"
+   ],
+   "steps": [
+    "Mise en place: lava muy bien los vegetales y ordena los utensilios.",
+    "Zanahoria: nivélala y déjala cuadrada. Después haz cortes en brunoise, julianas, cubos pequeños, bastones y rodajas. En otra zanahoria, por último, el paysanne.",
+    "Repollo: enróllalo y haz el corte chiffonade.",
+    "Cebolla cabezona: haz aros, julianas y corte en plumas.",
+    "Brócoli: quítale los tallos.",
+    "Pimentón: en julianas.",
+    "Ajo: finamente picado.",
+    "Cebolla larga: doble cincelado y brunoise.",
+    "Apio: medias lunas y cubos pequeños.",
+    "Habichuela: corte alargado y vichy."
+   ],
+   "notes": "Herramientas: cuchillos número 10, 6 y 3, tabla. Montaje: plato.",
+   "fav": false,
+   "created": 1764699100000
+  },
+  {
+   "id": "lau-cortes-frutas",
+   "title": "Cortes de frutas",
+   "cat": "Técnicas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "1 piña",
+    "1 melón",
+    "1 sandía",
+    "4 fresas",
+    "1 banano",
+    "1 kiwi",
+    "1 mango",
+    "1 papaya",
+    "1 limón",
+    "1 naranja",
+    "1 racimo de uvas"
+   ],
+   "steps": [
+    "Lava muy bien las frutas y ordena los utensilios.",
+    "Fresa: haz pequeñas líneas y forma un abanico, flor, medias lunas y rodajas.",
+    "Kiwi: pélalo y haz rodajas y medias lunas.",
+    "Limón: corta rodajas finas. Pártelo a la mitad y dale la vuelta. Medias lunas.",
+    "Papaya: pélala y haz acanalados, cubos y medias lunas.",
+    "Piña: pélala y quítale el corazón. Haz acanalado, cubos, media luna, cuadros y macedonia.",
+    "Sandía: quítale la cola de ambos lados, pela la mitad y córtala. De la mitad pelada corta a la mitad de nuevo, y con la otra mitad que no está pelada haz lo mismo.",
+    "Banano: pélalo y haz cortes en sesgo y redondos.",
+    "Mango: pélalo y córtalo dejando la pepa libre. Haz láminas, macedonia, bastones, cubos pequeños y brunoise.",
+    "Monta en un plato redondo y haz una combinación con las frutas."
+   ],
+   "notes": "Herramientas: cuchillos número 10, 6 y 3, tabla. Montaje: plato.",
+   "fav": false,
+   "created": 1764699040000
+  },
+  {
+   "id": "lau-fricase",
+   "title": "Fricasé de pollo",
+   "cat": "Almuerzo",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "2 pechugas de pollo",
+    "1 litro de fondo",
+    "400 ml de crema de leche",
+    "100 g de cebolla cabezona",
+    "20 g de ajo",
+    "100 g de apio",
+    "1 g de sal",
+    "1 g de pimienta"
+   ],
+   "steps": [
+    "Porciona el pollo, corta la cebolla en brunoise y pica el ajo.",
+    "Sella el pollo, sofríe los vegetales y agrega el fondo. Añade el pollo y la crema de leche.",
+    "Sirve en un plato y añade perejil."
+   ],
+   "notes": "Pollo cocido en una salsa cremosa. Herramientas: bowl, cuchillo, tabla, cucharón, sartén. Montaje: plato, pinzas.",
+   "fav": false,
+   "created": 1764698980000
+  },
+  {
+   "id": "lau-croquetas",
+   "title": "Croquetas de papa",
+   "cat": "Acompañamientos",
+   "time": 0,
+   "serv": 2,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "2 kg de papa pastusa",
+    "100 g de mantequilla",
+    "3 huevos",
+    "100 g de harina de trigo",
+    "100 g de miga de pan",
+    "10 g de sal",
+    "5 g de pimienta",
+    "1 litro de aceite"
+   ],
+   "steps": [
+    "Lava y pela la papa, cocínala hasta ablandar y hazla puré.",
+    "Prepara el empanizado (harina, huevo y miga de pan) y calienta el aceite.",
+    "Haz bolas con el puré, pásalas por el empanizado francés y fríelas hasta dorar.",
+    "Emplata 2 porciones y decora con perejil."
+   ],
+   "notes": "A base de puré de papa con apanado francés: suaves por dentro y crujientes por fuera. Herramientas: olla, bandeja, espumadera, tabla, cuchillo, bowl. Montaje: plato, pinza, cuchara.",
+   "fav": false,
+   "created": 1764698920000
+  },
+  {
+   "id": "lau-arroz-espinaca",
+   "title": "Arroz con espinaca",
+   "cat": "Almuerzo",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "2 kg de arroz blanco",
+    "30 g de espinaca",
+    "3 dientes de ajo",
+    "30 ml de aceite",
+    "10 g de sal",
+    "20 g de cebolla"
+   ],
+   "steps": [
+    "Lava y blanquea la espinaca y lícuala. Pica el ajo y la cebolla.",
+    "Sofríe la cebolla y el ajo, añade el arroz y la espinaca, cocina y deja que reduzca.",
+    "Pon papel aluminio y tapa hasta secar.",
+    "Sirve en un plato."
+   ],
+   "notes": "Arroz mezclado con espinaca que le da color verde. Herramientas: bowl, cucharón, tabla, aluminio, cuchillo, olla. Montaje: plato, cucharón.",
+   "fav": false,
+   "created": 1764698860000
+  },
+  {
+   "id": "lau-bechamel",
+   "title": "Bechamel y sus derivadas",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "Salsa bechamel (base)",
+    "Queso rallado",
+    "Cebolla pochada",
+    "Mantequilla",
+    "Camarones",
+    "Crema batida",
+    "Yema de huevo",
+    "Limón"
+   ],
+   "steps": [
+    "Mornay (bechamel + queso rallado): mezcla con la bechamel caliente hasta derretir.",
+    "Soubise (bechamel + cebolla pochada): mezcla la bechamel con la cebolla cocinada en mantequilla.",
+    "Nantua (bechamel + mantequilla + camarón): añade el camarón a la bechamel.",
+    "Mousseline (bechamel + crema batida): con la bechamel fría, mezcla suave la crema.",
+    "Surette (bechamel + yema de huevo + mantequilla + limón): mezcla todo lo anterior con la bechamel hasta emulsionar."
+   ],
+   "notes": "Del cuadro \"Salsa madre y derivadas\".",
+   "fav": false,
+   "created": 1764698800000
+  },
+  {
+   "id": "lau-veloute",
+   "title": "Velouté y sus derivadas",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "Salsa velouté (base)",
+    "Yema de huevo",
+    "Jugo de limón",
+    "Crema de leche",
+    "Champiñones",
+    "Jerez"
+   ],
+   "steps": [
+    "Allemande (velouté + yema de huevo + jugo de limón): mezcla todo hasta espesar.",
+    "Suprême (velouté + crema de leche): mezcla todo hasta dar cremosidad.",
+    "Normande (velouté + crema + yema de huevo): mezcla todo fuera del fuego.",
+    "Poulette (velouté + champiñones + crema): saltea los champiñones y mezcla todo lo anterior.",
+    "Financière (velouté + champiñones + jerez): saltea los champiñones y mezcla todo lo anterior."
+   ],
+   "notes": "Del cuadro \"Salsa madre y derivadas\".",
+   "fav": false,
+   "created": 1764698740000
+  },
+  {
+   "id": "lau-espanola",
+   "title": "Salsa española y sus derivadas",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "Salsa española (base)",
+    "Fondo oscuro",
+    "Mostaza",
+    "Trufa",
+    "Vino tinto",
+    "Champiñones",
+    "Vino blanco"
+   ],
+   "steps": [
+    "Demi-glace (española + fondo oscuro): cocina todo hasta espesar.",
+    "Robert (española + mostaza): añade la española caliente a la mostaza e intégralo.",
+    "Périgueux (española + trufa): añade la trufa a la española.",
+    "Bordelesa (española + vino tinto): añade el vino a la española.",
+    "Chasseur (española + champiñones + vino blanco): añade todo y mezcla."
+   ],
+   "notes": "Del cuadro \"Salsa madre y derivadas\".",
+   "fav": false,
+   "created": 1764698680000
+  },
+  {
+   "id": "lau-tomate",
+   "title": "Salsa de tomate y sus derivadas",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Fácil",
+   "photo": "",
+   "ing": [
+    "Salsa de tomate (base)",
+    "Ajo",
+    "Cebolla",
+    "Hierbas",
+    "Pimentón",
+    "Tomillo",
+    "Pimentón morrón",
+    "Albahaca",
+    "Orégano",
+    "Anchoas",
+    "Alcaparras",
+    "Aceitunas"
+   ],
+   "steps": [
+    "Provenzal (tomate + ajo + cebolla + hierbas): sofríe el ajo y la cebolla, añade el resto y cocina.",
+    "Créole (tomate + cebolla + ajo + pimentón + tomillo): mezcla todo.",
+    "Portugaise (tomate + pimentón morrón salteado + cebolla + ajo): saltea el pimentón, la cebolla y el ajo, y agrega el tomate.",
+    "Italienne (tomate + albahaca + orégano + ajo): añade todo a la salsa de tomate.",
+    "Napolitana (tomate + anchoas + alcaparras + aceitunas): pica todo y mézclalo con el tomate."
+   ],
+   "notes": "Del cuadro \"Salsa madre y derivadas\".",
+   "fav": false,
+   "created": 1764698620000
+  },
+  {
+   "id": "lau-holandesa-derivadas",
+   "title": "Holandesa y sus derivadas",
+   "cat": "Salsas",
+   "time": 0,
+   "serv": 1,
+   "dif": "Media",
+   "photo": "",
+   "ing": [
+    "Salsa holandesa (base)",
+    "Chalota",
+    "Estragón",
+    "Vinagre",
+    "Crema batida",
+    "Puré de tomate",
+    "Pimentón",
+    "Jugo de naranja",
+    "Mostaza"
+   ],
+   "steps": [
+    "Bearnesa (holandesa + chalota + estragón + vinagre): reduce las chalotas con todo lo demás y añádelo a la holandesa.",
+    "Mousseline (holandesa + crema batida): con la holandesa fría, mezcla con la crema.",
+    "Choron (holandesa + puré de tomate + pimentón): mezcla todo.",
+    "Maltaise (holandesa + jugo de naranja): mezcla todo.",
+    "Dijon (holandesa + mostaza): mezcla todo."
+   ],
+   "notes": "Del cuadro \"Salsa madre y derivadas\". La receta de la base está en \"Salsa holandesa\".",
+   "fav": false,
+   "created": 1764698560000
+  }
+ ],
+ "shop": []
+}
