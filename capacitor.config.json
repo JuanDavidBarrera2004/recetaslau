@@ -1,0 +1,12 @@
+{
+  "appId": "com.recetaslau.app",
+  "appName": "RecetasLau",
+  "webDir": "www",
+  "backgroundColor": "#e4572e",
+  "ios": {
+    "contentInset": "never"
+  },
+  "android": {
+    "backgroundColor": "#e4572e"
+  }
+}
